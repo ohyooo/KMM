@@ -8,8 +8,8 @@ version_code = "10"
 version_name = "2.10"
 compose_compiler = "1.5.15"
 
-agp = "9.2.1"
-kotlin = "2.3.21"
+agp = "9.5.3"
+kotlin = "2.5.0"
 
 [plugins]
 agp = { id = "com.android.application", version.ref = "agp" }
