@@ -25,7 +25,7 @@ kotlinx-coroutines = "org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0"
 
 
 # AndroidX
-androidx-core-ktx = "androidx.core:core-ktx:1.18.0"
+androidx-core-ktx = "androidx.core:core-ktx:1.20.0"
 androidx-activity = "androidx.activity:activity:1.13.0"
 activity-compose = "androidx.activity:activity-compose:1.13.0"
 compose-compiler = { module = "androidx.compose.compiler:compiler", version.ref = "compose_compiler" }
